@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IronPulse — Premium gym equipment, lab-tested protein powders, science-backed training plans, and Indian macro diet coaching." />
+  <title>IronPulse | Gym Equipment, Protein Powders &amp; Coaching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Shared Sticky Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Home">
+        <span class="brand-mark" data-brand-initials>IP</span>
+        <span data-brand-name>IronPulse</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="equipment.html" class="nav-link">Gym Equipment</a>
+        <a href="training.html" class="nav-link">Training Plans</a>
+        <a href="diet.html" class="nav-link">Diet Plans</a>
+        <a href="protein.html" class="nav-link">Protein Powders</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-trigger" id="open-cart-btn" aria-label="Open shopping cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb--lime" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb--orange" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-pill">
+            <span class="hero-pill-dot" aria-hidden="true"></span>
+            Lab-Tested Fuel &amp; Pro Iron • Pan-India
+          </span>
+          <h1 class="hero-title">
+            BUILD RAW <br />
+            <span class="typing-word" id="hero-typing">STRENGTH</span><br />
+            <span class="text-gradient">EVERY SINGLE REP.</span>
+          </h1>
+          <p class="hero-lead">
+            Commercial-grade home gym equipment, Eurofins-verified whey isolates, and personalized Indian diet &amp; training protocols engineered for lifters who refuse shortcuts.
+          </p>
+          <div class="hero-cta-group">
+            <a href="equipment.html" class="btn btn-primary">Shop Equipment</a>
+            <a href="protein.html" class="btn btn-accent-orange">Explore Proteins</a>
+            <a href="training.html" class="btn btn-secondary">Training Plans</a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value" data-counter="14500" data-suffix="+">0+</div>
+              <div class="hero-stat-label">Active Lifters</div>
+            </div>
+            <div>
+              <div class="hero-stat-value" data-counter="100" data-suffix="%">0%</div>
+              <div class="hero-stat-label">Batch Lab Tested</div>
+            </div>
+            <div>
+              <div class="hero-stat-value" data-counter="48" data-suffix=" Hr">0 Hr</div>
+              <div class="hero-stat-label">Express Dispatch</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-showcase-card reveal">
+            <div class="hero-showcase-media">
+              <img src="images/Home/hero-athlete.jpg" alt="Athlete training with heavy dumbbells in dark gym studio" onerror="handleImageError(this)" />
+            </div>
+            <div class="hero-floating-badge">
+              <div>
+                <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent-primary);font-weight:700;">Featured Stack</div>
+                <div style="font-family:var(--font-display);font-size:1.25rem;font-weight:700;">Bio-Whey + Fat Loss Shred</div>
+              </div>
+              <a href="protein.html" class="btn btn-primary btn-sm">Shop Stack</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Four Pillars of Performance</span>
+            <h2 class="section-title">Shop By Category</h2>
+          </div>
+          <p class="section-subtitle">Everything needed to build a high-output physique under one roof—iron, fuel, programming, and Indian nutrition.</p>
+        </div>
+
+        <div class="category-grid">
+          <a href="equipment.html" class="category-card reveal">
+            <div class="category-media">
+              <img src="images/Home/cat-equipment.jpg" alt="Heavy dumbbells, barbells, and adjustable benches" onerror="handleImageError(this)" />
+            </div>
+            <div class="category-body">
+              <div>
+                <span class="category-tag">10+ Pro Essentials</span>
+                <h3 class="category-title">Gym Equipment</h3>
+                <p class="card-desc">Hex dumbbells, steel Olympic plates, FID benches, and squat cages.</p>
+              </div>
+              <span class="category-link-text">Browse Gear &rarr;</span>
+            </div>
+          </a>
+
+          <a href="training.html" class="category-card reveal">
+            <div class="category-media">
+              <img src="images/Home/cat-training.jpg" alt="Structured strength and hypertrophy coaching sessions" onerror="handleImageError(this)" />
+            </div>
+            <div class="category-body">
+              <div>
+                <span class="category-tag">8 Guided Splits</span>
+                <h3 class="category-title">Training Plans</h3>
+                <p class="card-desc">Beginner to Athlete periodized programs with video form cues.</p>
+              </div>
+              <span class="category-link-text">View Programs &rarr;</span>
+            </div>
+          </a>
+
+          <a href="diet.html" class="category-card reveal">
+            <div class="category-media">
+              <img src="images/Home/cat-diet.jpg" alt="High-protein meal prep bowls and macro nutrition" onerror="handleImageError(this)" />
+            </div>
+            <div class="category-body">
+              <div>
+                <span class="category-tag">8 Macro Protocols</span>
+                <h3 class="category-title">Diet Plans</h3>
+                <p class="card-desc">Indian veg, vegan, keto, budget, and lean-bulk meal blueprints.</p>
+              </div>
+              <span class="category-link-text">Pick Your Diet &rarr;</span>
+            </div>
+          </a>
+
+          <a href="protein.html" class="category-card reveal">
+            <div class="category-media">
+              <img src="images/Home/cat-protein.jpg" alt="Whey isolate, concentrate, and plant protein tubs" onerror="handleImageError(this)" />
+            </div>
+            <div class="category-body">
+              <div>
+                <span class="category-tag">NABL Certified</span>
+                <h3 class="category-title">Protein Powders</h3>
+                <p class="card-desc">Whey concentrate, 90% isolate, casein, vegan &amp; mass gainers.</p>
+              </div>
+              <span class="category-link-text">Shop Nutrition &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products & Plans -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Community Favorites</span>
+            <h2 class="section-title">Featured Drops</h2>
+          </div>
+          <a href="equipment.html" class="btn btn-secondary btn-sm">View Full Store</a>
+        </div>
+
+        <div class="cards-grid" id="featured-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Verified Results</span>
+            <h2 class="section-title">Built By Our Lifters</h2>
+          </div>
+          <p class="section-subtitle">Real transformations from lifters training at commercial clubs and home garages across India.</p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- Standout ABOUT ME Section (Directly Above Footer) -->
+    <section class="about-section" id="about-me" aria-labelledby="founder-name">
+      <div class="container">
+        <div class="about-top-grid">
+          <div class="about-photo-frame reveal">
+            <div class="about-photo-inner">
+              <img id="founder-photo" src="images/Home/founder-profile.jpg" alt="Arjun Malhotra — Founder and Head Coach" onerror="handleImageError(this)" />
+            </div>
+            <span class="about-role-badge" id="founder-role">Founder • CSCS Coach</span>
+          </div>
+
+          <div class="reveal">
+            <span class="section-eyebrow">Meet The Coach Behind The Iron</span>
+            <h2 class="about-name" id="founder-name">Arjun Malhotra</h2>
+            <p class="about-bio" id="founder-bio"></p>
+
+            <div class="about-counters" id="about-counters"></div>
+          </div>
+        </div>
+
+        <div class="achievements-header reveal">
+          <div>
+            <span class="section-eyebrow">Interactive Career Timeline</span>
+            <h3 class="section-title" style="font-size:clamp(1.7rem,3vw,2.3rem);">Milestones &amp; Achievements</h3>
+          </div>
+          <span class="achievements-hint">Click or press Enter on any card to flip for verified details</span>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-mark" data-brand-initials>IP</span>
+            <span data-brand-name>IronPulse</span>
+          </a>
+          <p class="footer-text">
+            India’s high-performance destination for commercial-grade home gym iron, lab-verified protein supplements, and structured coaching plans.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#instagram" class="social-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </a>
+            <a href="#youtube" class="social-btn" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+            <a href="#twitter" class="social-btn" aria-label="X / Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="equipment.html">Gym Equipment</a></li>
+            <li><a href="training.html">Training Plans</a></li>
+            <li><a href="diet.html">Diet Plans</a></li>
+            <li><a href="protein.html">Protein Powders</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:support@ironpulse.in" data-brand-email>support@ironpulse.in</a></li>
+            <li style="color:var(--text-secondary);font-size:0.9rem;" data-brand-phone>+91 98765 43210</li>
+            <li style="color:var(--text-muted);font-size:0.86rem;" data-brand-address>24/B Indiranagar 100ft Rd, Bengaluru, KA 560038</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Weekly Training Drops</h4>
+          <p style="color:var(--text-muted);font-size:0.88rem;">Get free macro guides, restock alerts, and early access to flash sales.</p>
+          <form class="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 <span data-brand-name>IronPulse</span> Fitness Pvt. Ltd. All rights reserved.</p>
+        <p>Prices in INR (&#8377;) inclusive of GST • Lab-Tested Guarantee</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer & Quick-View Modal -->
+  <div class="backdrop" id="modal-backdrop"></div>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Your Bag</h2>
+      <button type="button" class="btn-icon" id="close-cart-btn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items-list"></div>
+    <div class="drawer-footer">
+      <div class="cart-summary-row">
+        <span>Total Payable</span>
+        <span class="cart-summary-total" id="cart-total-amount">&#8377;0</span>
+      </div>
+      <button type="button" class="btn btn-primary" id="cart-checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="quickview-modal" role="dialog" aria-modal="true" aria-label="Product Quick View">
+    <button type="button" class="btn-icon modal-close" id="close-quickview-btn" aria-label="Close modal">&times;</button>
+    <div class="modal-content" id="quickview-body"></div>
+  </div>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
